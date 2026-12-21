@@ -21,5 +21,5 @@ TypeScript · JavaScript · React · Next.js · Node.js · Cloudflare Workers ·
 
 - Website: [roamready.cv](https://roamready.cv)
 - LinkedIn: [linkedin.com/in/balevan](https://www.linkedin.com/in/balevan) · RoamReady page: [linkedin.com/company/roamreadycv](https://www.linkedin.com/company/roamreadycv)
-- X: [@LeeFinanceVN](https://x.com/LeeFinanceVN)
+- X: [@roamreadycv](https://x.com/roamreadycv)
 - Hashnode: [leefinance.hashnode.dev](https://leefinance.hashnode.dev)
